@@ -1,6 +1,6 @@
 'use client'
 
-import { useAppSelector } from '@/redux/features/hooks'
+import { useAppSelector } from '@/redux/hooks'
 import React from 'react'
 
 export default function DisplayAmount() {

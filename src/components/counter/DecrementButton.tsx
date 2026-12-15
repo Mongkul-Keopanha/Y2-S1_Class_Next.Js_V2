@@ -1,7 +1,7 @@
 'use client'
 
 import { decrement } from '@/redux/features/counter/CounterSlice';
-import { useAppDispatch } from '@/redux/features/hooks';
+import { useAppDispatch } from '@/redux/hooks';
 import React from 'react'
 
 export default function DecrementButton() {
