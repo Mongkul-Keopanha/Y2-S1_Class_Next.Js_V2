@@ -9,6 +9,7 @@ async function getData(): Promise<ItemType[]> {
 }
 
 export default async function ProductPage() {
+  
   const data = await getData();
 
   return (

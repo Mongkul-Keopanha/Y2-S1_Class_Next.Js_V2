@@ -48,6 +48,7 @@ export default function ProductCardComponent({
           </div>
 
           <button
+            className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-slate-900 px-4 py-2.5 text-xs font-semibold text-white shadow-sm transition-all duration-200 hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 active:scale-[0.98] sm:text-sm"
             type="button"
             onClick={() =>
               dispatch(
@@ -61,7 +62,6 @@ export default function ProductCardComponent({
                 })
               )
             }
-            className="inline-flex w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-slate-900 px-4 py-2.5 text-xs font-semibold text-white shadow-sm transition-all duration-200 hover:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2 active:scale-[0.98] sm:text-sm"
           >
             <svg
               xmlns="http://www.w3.org/2000/svg"

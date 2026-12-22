@@ -9,8 +9,9 @@ import {
 } from "@/redux/features/cart/CartSlice";
 
 export default function CartComponent() {
-  const carts = useAppSelector((state) => state.cart);
+
   const dispatch = useAppDispatch();
+  const carts = useAppSelector((state) => state.cart);
 
   return (
     <section className="min-h-screen bg-slate-50 py-10 px-4 sm:px-6 lg:px-8">
@@ -129,7 +130,7 @@ export default function CartComponent() {
                       className="flex h-9 w-9 cursor-pointer items-center justify-center text-base font-medium text-slate-600 transition hover:bg-slate-100 hover:text-slate-900 active:bg-slate-200">
                       −
                     </button>
-                    <span className="min-w-[2.5rem] border-x border-slate-200 px-2 text-center text-sm font-semibold text-slate-900">
+                    <span className="min-w-10 border-x border-slate-200 px-2 text-center text-sm font-semibold text-slate-900">
                       {item.quantity}
                     </span>
                     <button
