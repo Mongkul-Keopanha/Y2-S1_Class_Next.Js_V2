@@ -1,7 +1,6 @@
 import ProductCardComponent from "@/components/product/ProductCardComponent";
 import { ItemType } from "@/redux/features/cart/CartSlice";
 import Link from "next/link";
-import React from "react";
 
 async function getData(): Promise<ItemType[]> {
   const res = await fetch(`${process.env.DUMMY_BASE_URL}/products`);
