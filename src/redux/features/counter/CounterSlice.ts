@@ -1,6 +1,4 @@
-
 // using createSlice (rtk)
-
 import { createSlice } from "@reduxjs/toolkit";
 
 // create initializeState
